@@ -337,7 +337,7 @@ for base_idx=1:1:num_loc
     plot(base_protection_pts(:,2),base_protection_pts(:,1),'ok')
     grid on;
     size(base_protection_pts)
-    plot_google_map('maptype','terrain','APIKey','AIzaSyCgnWnM3NMYbWe7N4svoOXE7B2jwIv28F8') %%%Google's API key made by nick.matlab.error@gmail.com
+    plot_google_map('maptype','terrain')
     filename1=strcat('Operational_Area_',data_label1,'.png');
     pause(0.1)
     saveas(gcf,char(filename1))
@@ -378,7 +378,7 @@ for base_idx=1:1:num_loc
     plot(sim_bound(:,2),sim_bound(:,1),'-r','LineWidth',3)
     plot(base_protection_pts(:,2),base_protection_pts(:,1),'sr','Linewidth',4)
     grid on;
-    plot_google_map('maptype','terrain','APIKey','AIzaSyCgnWnM3NMYbWe7N4svoOXE7B2jwIv28F8') %%%Google's API key made by nick.matlab.error@gmail.com
+    plot_google_map('maptype','terrain')
     filename1=strcat('Sim_Area_Deployment_',data_label1,'.png');
     pause(0.1)
     saveas(gcf,char(filename1))
